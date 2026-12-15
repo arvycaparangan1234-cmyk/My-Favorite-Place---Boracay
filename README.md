@@ -1,1 +1,1 @@
-# My-Favorite-Place---Boracay
+# My-Favorite-Place-Boracay
